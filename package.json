@@ -1,0 +1,16 @@
+{
+  "name": "graphql-testing-framework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js"
+  },
+  "dependencies": {
+    "graphql": "^16.15.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
